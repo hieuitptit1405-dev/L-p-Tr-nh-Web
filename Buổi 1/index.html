@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<!-- 1. Cấu trúc khung trang chuẩn -->
+<html lang="vi">
+<head>
+    <!-- Khai báo bảng mã Tiếng Việt và cấu hình hiển thị tốt trên điện thoại -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học HTML cho người mới bắt đầu </title>
+</head>
+<body>
+
+    <!-- 2. Thẻ bố cục (Layout) -->
+    <!-- Header: Phần đầu trang -->
+    <header>
+        <h1>Học HTML Từ A Đến Z</h1>
+        <!-- Nav: Menu điều hướng -->
+        <nav>
+            <a href="#van-ban">Văn bản</a> | 
+            <a href="#danh-sach">Danh sách</a> | 
+            <a href="#da-phuong-tien">Hình ảnh & Video</a> | 
+            <a href="#bieu-mau">Form Nhập Liệu</a> | 
+            <a href="#bang">Bảng</a>
+        </nav>
+    </header>
+
+    <hr> <!-- Thẻ tạo đường kẻ ngang phân cách -->
+
+    <!-- Main: Chứa nội dung chính của trang web -->
+    <main>
+
+        <!-- Thẻ Section: Phân đoạn chủ đề -->
+        <section id="van-ban">
+            <h2>1. Thẻ Định Dạng Văn Bản</h2>
+            
+            <p>Đây là một <b>đoạn văn bản</b> (thẻ p). Bạn có thể <strong>in đậm quan trọng</strong>, <em>in nghiêng</em>, hoặc <mark>tô vàng highlight</mark> văn bản.</p>
+            
+            <p>Thử xuống dòng bằng thẻ br:<br>Dòng thứ nhất<br>Dòng thứ hai</p>
+
+            <p>Công thức hóa học của nước: H<sub>2</sub>O (dùng sub) | Bình phương của X: X<sup>2</sup> (dùng sup)</p>
+        </section>
+
+        <hr>
+
+        <section id="danh-sach">
+            <h2>2. Thẻ Danh Sách</h2>
+            
+            <!-- ul: Danh sách chấm tròn (Unordered List) -->
+            <h3>Món ăn yêu thích (Danh sách không thứ tự - ul)</h3>
+            <ul>
+                <li>Phở Bò</li>
+                <li>Bún Chả</li>
+                <li>Bánh Mì</li>
+            </ul>
+
+            <!-- ol: Danh sách đánh số 1, 2, 3 (Ordered List) -->
+            <h3>Các bước học HTML (Danh sách có thứ tự - ol)</h3>
+            <ol>
+                <li>Xem file mã nguồn này.</li>
+                <li>Tự gõ lại vào máy tính.</li>
+                <li>Mở trên trình duyệt để kiểm tra kết quả.</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section id="da-phuong-tien">
+            <h2>3. Thẻ Liên Kết & Đa Phương Tiện</h2>
+
+            <!-- a: Liên kết chuyển trang -->
+            <p>Truy cập <a href="https://www.facebook.com/?locale=vi_VN" target="_blank">Facebook:Nguyễn Xuân Hiếu</a> (target="_blank" giúp mở tab mới).</p>
+
+            <!-- img: Thẻ chèn hình ảnh -->
+            <h3>Chèn Hình Ảnh (img)</h3>
+            <img src="file:///C:/Users/LOQ/OneDrive/Pictures/ai.png" alt="Hình ảnh minh hoạ" width="300">
+
+            <!-- video: Thẻ nhúng video -->
+            <h3>Nhúng Video (video)</h3>
+            <video controls width="320">
+                <source src="file:///C:/Users/LOQ/OneDrive/Videos/robot.mp4.mp4" type="video/mp4">
+                Trình duyệt của bạn không hỗ trợ thẻ video.
+            </video>
+        </section>
+
+        <hr>
+
+        <section id="bieu-mau">
+            <h2>4. Thẻ Biểu Mẫu (Form)</h2>
+            <p>Dùng để lấy thông tin từ người dùng:</p>
+
+            <!-- form: Chứa các ô nhập liệu -->
+            <!-- label: Nhãn cho các ô nhập liệu -->
+            <form action="#" method="POST">
+                <!-- Text input -->
+                <label for="username">Họ và tên:</label><br>
+                <input type="text" id="username" name="username" placeholder="Nhập tên của bạn..."><br><br>
+
+                <!-- Password input -->
+                <label for="pwd">Mật khẩu:</label><br>
+                <input type="password" id="pwd" name="pwd"><br><br>
+
+                <!-- Radio buttons: Chọn 1 trong nhiều -->
+                <label>Giới tính:</label><br>
+                <input type="radio" id="nam" name="gioitinh" value="nam">
+                <label for="nam">Nam</label>
+                <input type="radio" id="nu" name="gioitinh" value="nu">
+                <label for="nu">Nữ</label><br><br>
+
+                <!-- Checkbox: Chọn nhiều -->
+                <label>Sở thích:</label><br>
+                <input type="checkbox" id="da-bong" name="sothich" value="dabong">
+                <label for="da-bong">Chơi thể thao</label>
+                <input type="checkbox" id="doc-sach" name="sothich" value="docsach">
+                <label for="doc-sach">Viết code</label><br><br>
+
+                <!-- Dropdown Select -->
+                <!-- Thẻ option:đại diện cho một tuỳ chọn đơn lẻ trong list lựa chọn-->
+                <label for="city">Tỉnh / Thành phố:</label>
+                <select id="city" name="city">
+                    <option value="hn">Hà Nội</option>
+                    <option value="hcm">TP. Hồ Chí Minh</option>
+                    <option value="dn">Đà Nẵng</option>
+                    <option value="na">Nghệ An</option>
+                </select><br><br>
+
+                <!-- Textarea: Văn bản nhiều dòng -->
+                <label for="note">Ghi chú thêm:</label><br>
+                <textarea id="note" name="note" rows="3" cols="30" placeholder="Viết phản hồi của bạn..."></textarea><br><br>
+
+                <!-- Button Submit:là nút dùng để kích hoạt hành động gửi toàn bộ dữ liệu mà người dùng đã nhập -->
+                <button type="submit">Gửi Thông Tin</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="bang">
+            <h2>5. Thẻ Bảng (Table)</h2>
+            
+            <!-- table: Tạo bảng dữ liệu -->
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>Tên Thẻ</th>
+                        <th>Công Dụng</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>&lt;p&gt;</td>
+                        <td>Tạo đoạn văn bản</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>&lt;a&gt;</td>
+                        <td>Tạo đường dẫn liên kết</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>&lt;img&gt;</td>
+                        <td>Hiển thị hình ảnh</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer: Phần chân trang -->
+    <footer>
+        <p>&copy; Phone:0352036476</p>
+        <p>&copy; Email: hieuitptit1405@gmail.com</p>
+    </footer>
+
+</body>
+</html>
